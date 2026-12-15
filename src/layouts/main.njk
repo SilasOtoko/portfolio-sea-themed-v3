@@ -8,7 +8,7 @@
     {% set siteTitle   = "Josiah Schaefer | Front-End Developer" %}
     {% set siteDesc    = "Portfolio site for Josiah Schaefer, Front-End Developer." %}
     {% set siteUrl     = "https://josiahschaefer.com" %}
-    {% set pageUrl     = siteUrl + page.url %}
+    {% set pageUrl     = siteUrl + (pagePath or "/") %}
     {% set pageImage   = ogImage or (siteUrl + "/img/hgc.png") %}
     {% set resolvedTitle = (pageTitle + " | " + siteTitle) if pageTitle else siteTitle %}
     {% set resolvedDesc  = description or siteDesc %}
